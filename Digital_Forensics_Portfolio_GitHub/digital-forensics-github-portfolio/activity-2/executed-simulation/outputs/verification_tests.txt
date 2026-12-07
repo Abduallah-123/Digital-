@@ -1,0 +1,5 @@
+PASS | Original and working-copy SHA-256 match
+PASS | Timeline contains 9 expected events
+PASS | Target LNK record was identified
+PASS | LNK-to-USB time gap is six minutes
+PASS | Interpretation does not claim file copying

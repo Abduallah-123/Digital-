@@ -1,0 +1,10 @@
+timestamp_utc,source,event,detail
+2026-11-17T12:00:00Z,File metadata,File created: Budget.xlsx,C:\Users\analyst\Documents\Budget.xlsx
+2026-11-17T12:30:00Z,File metadata,File modified: Budget.xlsx,C:\Users\analyst\Documents\Budget.xlsx
+2026-11-18T08:02:00Z,Synthetic security event,Successful logon,analyst: Synthetic interactive logon
+2026-11-18T08:10:00Z,File metadata,File created: Project_Orion.xlsx,C:\Users\analyst\Documents\Project_Orion.xlsx
+2026-11-18T09:42:00Z,File metadata,File modified: Project_Orion.xlsx,C:\Users\analyst\Documents\Project_Orion.xlsx
+2026-11-18T09:44:00Z,Synthetic LNK record,Shortcut reference: Project_Orion.xlsx,C:\Users\analyst\Documents\Project_Orion.xlsx
+2026-11-18T09:50:00Z,Synthetic USB record,Device first seen: Kingston DataTraveler,USB-001
+2026-11-18T10:25:00Z,Synthetic USB record,Device last seen: Kingston DataTraveler,USB-001
+2026-11-18T10:31:00Z,Synthetic security event,Logoff,analyst: Synthetic logoff

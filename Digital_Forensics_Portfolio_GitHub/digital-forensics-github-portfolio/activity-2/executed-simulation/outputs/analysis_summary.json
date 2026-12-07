@@ -1,0 +1,10 @@
+{
+  "case_id": "DF-WIN-SIM-001",
+  "dataset_type": "synthetic_training_data",
+  "timeline_events": 9,
+  "target_lnk_references": 1,
+  "usb_records": 1,
+  "real_windows_image_examined": false,
+  "native_evtx_registry_lnk_parsing": false,
+  "conclusion": "Temporal correlation only; no proof of file copying."
+}

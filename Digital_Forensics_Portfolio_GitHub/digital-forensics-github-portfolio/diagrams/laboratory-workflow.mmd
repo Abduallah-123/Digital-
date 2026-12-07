@@ -1,0 +1,12 @@
+flowchart TD
+    A["Authorized training image"] --> B["Evidence intake and identification"]
+    B --> C["Record source, size and published hash"]
+    C --> D["Protected evidence copy"]
+    D --> E["Analysis workstation"]
+    E --> F["Autopsy examination"]
+    E --> G["Supporting Windows artifact parsers"]
+    F --> H["Artifact inventory and observations"]
+    G --> H
+    H --> I["Timeline and correlation"]
+    I --> J["Verification and limitations review"]
+    J --> K["Forensic report and appendices"]

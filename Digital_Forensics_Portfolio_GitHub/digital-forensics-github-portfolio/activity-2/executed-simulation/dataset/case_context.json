@@ -1,0 +1,7 @@
+{
+  "case_id": "DF-WIN-SIM-001",
+  "scenario": "Fictional inquiry into possible access to a confidential workbook near a removable-device connection.",
+  "dataset_type": "synthetic_training_data",
+  "notice": "Fabricated training records; not extracted from Windows or a real device.",
+  "timezone": "UTC"
+}

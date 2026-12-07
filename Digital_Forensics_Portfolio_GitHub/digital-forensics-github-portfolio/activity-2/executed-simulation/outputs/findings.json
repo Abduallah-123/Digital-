@@ -1,0 +1,20 @@
+[
+  {
+    "id": "F-01",
+    "observation": "Synthetic file metadata lists Project_Orion.xlsx modified at 09:42 UTC.",
+    "interpretation": "The training dataset represents the workbook as modified at that time.",
+    "limitation": "Not evidence from a real Windows endpoint."
+  },
+  {
+    "id": "F-02",
+    "observation": "Synthetic LNK row references the workbook at 09:44 UTC.",
+    "interpretation": "In a real case, a validated LNK artifact may support file-interaction analysis.",
+    "limitation": "CSV training row, not a native binary LNK; does not prove a person opened it."
+  },
+  {
+    "id": "F-03",
+    "observation": "Synthetic USB row records a device first seen at 09:50 UTC.",
+    "interpretation": "The record is six minutes after the shortcut-reference time.",
+    "limitation": "Does not prove the workbook was copied."
+  }
+]
